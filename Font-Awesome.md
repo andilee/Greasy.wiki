@@ -1,6 +1,6 @@
 # Font Awesome
 ## Font Awesome Icons
-http://fontawesome.io/icons/## 
+http://fontawesome.io/icons/
 
 ## Font Awesome Cheatsheet
 http://fontawesome.io/cheatsheet/
